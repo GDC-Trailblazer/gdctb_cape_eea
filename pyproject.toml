@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=45",
+requires = ["setuptools>=77.0.0",
             "setuptools_scm[toml]>=6.2",
             "wheel"]
 build-backend = 'setuptools.build_meta'
@@ -11,12 +11,12 @@ readme = "README.rst"
 dynamic = ["version"]
 authors = [{name = "Andrew Robbertz", email="andrew.l.robbertz@nasa.gov"},
           {name = "Richard Strub", email="richard.f.strub@nasa.gov"}]
-license = {file = "LICENSE.rst"}
+license = "Apache-2.0"
+license-files = ["LICENSE.rst"]
 requires-python = ">=3.12"
 keywords = ["nasa mission", "space weather"]
 classifiers = [
     "Development Status :: 3 - Alpha",
-    "License :: OSI Approved :: Apache 2.0",
     "Natural Language :: English",
     "Operating System :: OS Independent",
     "Programming Language :: Python",
@@ -57,8 +57,8 @@ style = ['ruff==0.17.6']
 [tool.setuptools.package-data]
 "gdctb_cape_eea.data" = ["**"]
 
-[tool.setuptools]
-packages = ["gdctb_cape_eea"]
+[tool.setuptools.packages.find]
+include = ["gdctb_cape_eea*"]
 
 [tool.setuptools_scm]
 write_to = "gdctb_cape_eea/_version.py"

@@ -13,11 +13,7 @@ from spacepy import pycdf
 
 import gdctb_cape_eea
 import gdctb_cape_eea.calibration as calib
-from gdctb_cape_eea import (
-    _calibration_directory,
-    _test_files_directory,
-    log,
-)
+from gdctb_cape_eea import _calibration_directory, _test_files_directory, log
 from gdctb_cape_eea.calibration.calibration import APIDS
 from gdctb_cape_eea.io import get_apid_for_file, is_boot_packet, read_ccsds
 from gdctb_cape_eea.stepper.stepper_table import (
